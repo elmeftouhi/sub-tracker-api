@@ -1,0 +1,35 @@
+-- V2__Seed_Default_Categories.sql
+-- Optional: Seed default categories for new users
+
+-- This migration creates a function to generate default categories
+-- when a new user registers. The actual category creation is handled
+-- at the application level, but this documents the default categories.
+
+-- Default categories (created by the application during user registration):
+-- 
+-- 1. Entertainment (color: #EF4444, icon: tv)
+--    For streaming services like Netflix, Spotify, Disney+
+-- 
+-- 2. Software (color: #3B82F6, icon: code)
+--    For software subscriptions like Adobe, JetBrains, GitHub
+-- 
+-- 3. News & Media (color: #10B981, icon: newspaper)
+--    For news subscriptions like WSJ, NYT, The Athletic
+-- 
+-- 4. Health & Fitness (color: #F59E0B, icon: heart)
+--    For gym memberships, Peloton, Headspace
+-- 
+-- 5. Cloud & Storage (color: #8B5CF6, icon: cloud)
+--    For iCloud, Google One, Dropbox
+-- 
+-- 6. Gaming (color: #EC4899, icon: gamepad)
+--    For Xbox Game Pass, PlayStation Plus, Nintendo Online
+-- 
+-- 7. Utilities (color: #6366F1, icon: lightning-bolt)
+--    For phone plans, internet, utilities
+-- 
+-- 8. Other (color: #9CA3AF, icon: folder)
+--    For uncategorized subscriptions
+
+-- Note: The application can create these categories automatically 
+-- when a user registers if desired. See UserService for implementation.
